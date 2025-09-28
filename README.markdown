@@ -1,4 +1,4 @@
-# Telecom Customer Churn Analysis
+# Telecom Customer Retention intelligence
 
 This project analyzes customer churn for Meven, a fictional telecom company, using Power BI. The goal is to understand why customers leave (churn rate: 27%), why they join (join rate: 6%), and how to keep them. I used data from 7,000 customers to find patterns in demographics, services, billing, offers, and churn reasons, and provided recommendations to reduce churn.
 
